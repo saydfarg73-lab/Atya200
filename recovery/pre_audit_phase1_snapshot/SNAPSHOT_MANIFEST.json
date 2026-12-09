@@ -1,0 +1,130 @@
+{
+  "createdFrom": "pre_corrective_phase1",
+  "files": [
+    {
+      "path": "src/App.tsx",
+      "size": 4898,
+      "sha256": "c14835ffbc17e4a49a134cdbbc9bef2d1a26bc21ea86c30da5d292633dc2947f"
+    },
+    {
+      "path": "src/index.css",
+      "size": 313,
+      "sha256": "c4170470195772694e6b3d8e3df712729d6fbb1e243f028fa9fdd07338d1a8a1"
+    },
+    {
+      "path": "src/main.tsx",
+      "size": 159,
+      "sha256": "30d02ee59cb6576973dea4368093b2dcae692a40668f288fdbc66a114873fcd3"
+    },
+    {
+      "path": "src/legal/deliveryMetadata.ts",
+      "size": 798,
+      "sha256": "a185951cda7aad0d311ae3656b3a3d06418e285d07dbd35af473ab8128265265"
+    },
+    {
+      "path": "src/legal/pipeline.ts",
+      "size": 5880,
+      "sha256": "ee1bb149f848130f1d57b8bc031826f0d0753376a03d733c0451d10d993b982e"
+    },
+    {
+      "path": "src/legal/types.ts",
+      "size": 12172,
+      "sha256": "d5ec9b71c13afaff915fe9c2fc8f91485086b3023eff23b574d9248b897cbdcf"
+    },
+    {
+      "path": "src/legal/registry/egyptianLegalRegistry.ts",
+      "size": 31062,
+      "sha256": "5eb769545e5634ded7143d2195520d24c42e3fbe87dc91d88fc93046875e2a58"
+    },
+    {
+      "path": "src/legal/engines/intakeAndFacts.ts",
+      "size": 21515,
+      "sha256": "1aef5b2bb8c9a0e36e16055b95a853d499b7d0dfba2bc0f9af987fc5495d0c1d"
+    },
+    {
+      "path": "src/legal/engines/lawAndProcedure.ts",
+      "size": 23420,
+      "sha256": "716ca91dccb6db12fa6163f0b63345ce60910f1a4e2810c2a597c7d162b219b2"
+    },
+    {
+      "path": "src/legal/engines/reasoningAndGates.ts",
+      "size": 18655,
+      "sha256": "c22e5010a036e6d243e29b37b7f97f94e9a66320572bf975573bb2346080b11b"
+    },
+    {
+      "path": "src/legal/engines/truthAndAdversarial.ts",
+      "size": 16833,
+      "sha256": "438cb976a5d3eb056a7fb06690f6b66dc5c73e38ab36a8357ec66f25c9b3004b"
+    },
+    {
+      "path": "src/legal/benchmarks/referenceCases.ts",
+      "size": 10939,
+      "sha256": "9211057776446d575357fb9f6d0d60d5b74729953b9fdfa3685cb7db6da88020"
+    },
+    {
+      "path": "src/legal/tests/mandatorySuite.ts",
+      "size": 23900,
+      "sha256": "11c3d995659cba5b4800a73c11d309c54bed6a0fb06f577e40d6e21b0b1b009a"
+    },
+    {
+      "path": "src/legal/tests/runTestsCli.ts",
+      "size": 1895,
+      "sha256": "193e26cc8827ac964df6367a91a97d1d7273b108f9b9f007963782d4dda77ce9"
+    },
+    {
+      "path": "src/components/CaseAnalysisView.tsx",
+      "size": 40549,
+      "sha256": "988c5ddbf900500d93070551a798bc2b3acaa11745408582532b9dbde05df655"
+    },
+    {
+      "path": "src/components/DeliveryPackageView.tsx",
+      "size": 5150,
+      "sha256": "7104c0b7848071ff32e8e910fcf95a1b83ed0ac03d22adfd842da0f7ecfe525e"
+    },
+    {
+      "path": "src/components/EnginesArchitectureView.tsx",
+      "size": 7918,
+      "sha256": "a059f419cac69127459bcb5af0d0f347f08735eb02a777796b455f51e59ad7ee"
+    },
+    {
+      "path": "src/components/TestsAndMetricsView.tsx",
+      "size": 5264,
+      "sha256": "4a218dce9ddf95d220de18f625fffd1c4ef1c59f229dd6c0ddd5b00996908ba1"
+    },
+    {
+      "path": "docs/ARCHITECTURE_GUIDE.md",
+      "size": 4756,
+      "sha256": "b705d580351f40ac03c71642a358b8af1a66cb24c664c0db770a3623f9b1c30a"
+    },
+    {
+      "path": "docs/OPERATIONS_AND_USAGE_GUIDE.md",
+      "size": 1901,
+      "sha256": "0004c793b8496be65099718ab84a4543829864adfbce4aff09619191b699b7a9"
+    },
+    {
+      "path": "reports/GAPS_AND_RISKS_REPORT.md",
+      "size": 2557,
+      "sha256": "e16622612009c518dc95bbbb8a9caaf723742c6b887485dba78d4b60f9e5a4a0"
+    },
+    {
+      "path": "reports/LEGAL_SOURCES_AND_VERIFICATION_LIMITS.md",
+      "size": 2281,
+      "sha256": "773824371ae52feef70a2694f588e63350ef39d562ee80ac4866c6217eaa0c4e"
+    },
+    {
+      "path": "reports/PROFESSIONAL_READINESS_REPORT.md",
+      "size": 2078,
+      "sha256": "ab9d063bcf33f726bd93e2315398ba5412874541c4609cc4edd4faa0fb510746"
+    },
+    {
+      "path": "reports/TEST_REPORT.md",
+      "size": 4745,
+      "sha256": "eee1c700cd24df6a5d97365e89489934a4aa12b260f2b1b325ebd553f6f7b095"
+    },
+    {
+      "path": "reports/test_results.json",
+      "size": 7158,
+      "sha256": "ca9f82b8d79a7d264ba9fdbb674dda0dfb9546a0e5611be2b9e97b7d6c9ba20b"
+    }
+  ]
+}

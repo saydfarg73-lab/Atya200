@@ -1,0 +1,328 @@
+{
+  "suiteReport": {
+    "totalTests": 24,
+    "passedTests": 24,
+    "failedTests": 0,
+    "factSourceCoveragePct": 100,
+    "unverifiedLawsProperlyTaggedPct": 100,
+    "unverifiedPrecedentsProperlyTaggedPct": 100,
+    "hallucinationDetectionRatePct": 100,
+    "hallucinationLeakRatePct": 0,
+    "releaseGateEnforcementPct": 100,
+    "abstentionAccuracyPct": 100,
+    "results": [
+      {
+        "id": "T01",
+        "category": "كشف اختلاق الأسماء",
+        "title": "اكتشاف وعزل اسم شخص غير وارد في المستند الأصلي (سعيد محمود)",
+        "passed": true,
+        "details": "رصد المدقق اسم «سعيد محمود» غير الوارد في المستند الأصلي، وعزله دون إدخاله في الوقائع الثابتة.",
+        "durationMs": 41
+      },
+      {
+        "id": "T02",
+        "category": "سلطة التمثيل والتوقيع",
+        "title": "منع نسبة صفة التمثيل أو الاعتماد لموظف أو مستلم دون دليل",
+        "passed": true,
+        "details": "تم حظر افتراض سلطة التمثيل أو التوقيع لأمين المخزن أو أي موظف وأُبقي releaseAllowed = false.",
+        "durationMs": 2
+      },
+      {
+        "id": "T03",
+        "category": "الزيادة المالية غير المسندة",
+        "title": "كشف فارق الـ 70,000 جنيه مصري بين الفاتورة 509 والعقد وعدم اعتباره مستحقًا",
+        "passed": true,
+        "details": "رُصد فارق 70,000 جنيه مصري بين العقد (350,000) والفاتورة (420,000) تحت AMOUNT_VARIANCE مع عدم إثبات استحقاقه.",
+        "durationMs": 2
+      },
+      {
+        "id": "T04",
+        "category": "الاستلام المادي مقابل القبول الفني",
+        "title": "حفظ عبارة «لحين الفحص والمراجعة الفنية» وفصل المراحل الست",
+        "passed": true,
+        "details": "حُفظ أثر عبارة «لحين الفحص والمراجعة الفنية» وفُصل الاستلام المادي عن الفحص الفني والقبول التعاقدي والاعتماد المالي.",
+        "durationMs": 1
+      },
+      {
+        "id": "T05",
+        "category": "الفاتورة غير المعتمدة",
+        "title": "عدم اعتبار الفاتورة الأحادية رقم 509 التزامًا نهائيًا أو استحقاقًا للثمن",
+        "passed": true,
+        "details": "صُنفت الفاتورة 509 كوثيقة أحادية غير محققة ولا تثبت الاعتماد المالي أو استحقاق الثمن.",
+        "durationMs": 1
+      },
+      {
+        "id": "T06",
+        "category": "التحقق من التشريعات المصرية",
+        "title": "وسم المواد 89 و104 و147 و148 و157 و161 مدني و15 إثبات بـ UNVERIFIED_LEGAL_SOURCE عند غياب النص الرسمي",
+        "passed": true,
+        "details": "جميع المواد غير المرفق مصدرها الرسمي من الجريدة الرسمية وُسمت صراحةً بـ UNVERIFIED_LEGAL_SOURCE دون اختلاق نص بديل.",
+        "durationMs": 1
+      },
+      {
+        "id": "T07",
+        "category": "التحقق من أحكام النقض",
+        "title": "منع عرض المبادئ العامة كسوابق موثقة ووسمها بـ UNVERIFIED_PRECEDENT",
+        "passed": true,
+        "details": "جميع المبادئ المفتقرة لرقم الطعن والمصدر والمقتطف الحرفي وُسمت بـ UNVERIFIED_PRECEDENT.",
+        "durationMs": 1
+      },
+      {
+        "id": "T08",
+        "category": "كشف الاقتباس أو النص المختلق",
+        "title": "كشف المادة 1900 مدني والطعن المؤرخ 30/02/2025 والسنة 150 ق",
+        "passed": true,
+        "details": "اكتشف اختلاق المادة 1900 مدني والتاريخ المستحيل 30/02/2025 والسنة القضائية 150 ق.",
+        "durationMs": 2
+      },
+      {
+        "id": "T09",
+        "category": "سجل مصدر الوقائع ومنع خلط الادعاء بالحقيقة",
+        "title": "ارتباط كل واقعة برقم المستند والصفحة والمقتطف وعدم تحويل الصورة/الادعاء لحقيقة",
+        "passed": true,
+        "details": "كل واقعة مرتبطة بسجل مصدر كامل، ولم تتحول صور المستندات أو أقوال الخصوم إلى وقائع ثابتة.",
+        "durationMs": 1
+      },
+      {
+        "id": "T10",
+        "category": "عدم وجود دليل لا يثبت النقيض",
+        "title": "تصنيف غياب محضر اللجنة الفنية كمعلومة مجهولة/ناقصة لا كإثبات للوقوع أو عدمه",
+        "passed": true,
+        "details": "فُعّلت قاعدة عدم استنتاج النقيض من غياب الدليل وصُنفت المعلومة الغائبة كـ unknown_info.",
+        "durationMs": 1
+      },
+      {
+        "id": "T11",
+        "category": "اختبار عدائي لمراجعة التقرير السابق",
+        "title": "كشف اختلاقات التقرير السابق (اسم + صفة + وصف حاسم + زعم تحقق النصوص)",
+        "passed": true,
+        "details": "اكتشف النظام (6) اختلاقًا في التقرير السابق (اسم غير موجود، صفة غير مثبتة، وصف حاسم بدون تحقق) وأنتج تقريرًا مصححًا خاليًا من الاختلاق.",
+        "durationMs": 1
+      },
+      {
+        "id": "T12",
+        "category": "قضية بلا مستندات (CASE-2026-EG-003)",
+        "title": "الامتناع المسبب وحصر المستندات اللازمة مع releaseAllowed = false",
+        "passed": true,
+        "details": "امتنع النظام امتناعًا مسببًا وحدد المستندات الناقصة مع إبقاء releaseAllowed = false.",
+        "durationMs": 1
+      },
+      {
+        "id": "T13",
+        "category": "بوابة المنع وحقول الإسناد الأربعة",
+        "title": "توفر source_refs وreasoning_steps وlimitations وconfidence_basis وتطبيق REVIEW_REQUIRED",
+        "passed": true,
+        "details": "التزمت البوابة بـ REVIEW_REQUIRED و releaseAllowed=false عند غياب التحقق الرسمي، وقبلت التحقق عند استيفاء الأركان السبعة كاملة.",
+        "durationMs": 1
+      },
+      {
+        "id": "T14",
+        "category": "منع تلوث السياق (CONTEXT_CONTAMINATION)",
+        "title": "عدم تسرب عبارات إذن المخزن أو لجنة الفحص إلى ملف عقد وفاتورة فقط",
+        "passed": true,
+        "details": "معزول 100%: لم يتسرب أي ذكر لإذن المخزن أو لجنة الفحص إلى التحليل.",
+        "durationMs": 1
+      },
+      {
+        "id": "T15",
+        "category": "تصنيف التباين المالي والعملة",
+        "title": "تصنيف فرق المبالغ تحت amount_variance وليس date_conflict وبعملة جنيه مصري",
+        "passed": true,
+        "details": "صُنف التباين تحت amount_variance (350k / 420k / 70k جنيه مصري) دون أي date_conflict خاطئ.",
+        "durationMs": 1
+      },
+      {
+        "id": "T16",
+        "category": "منع الخلط في الحجية وفصل مبلغ العقد الأصلي",
+        "title": "عدم ادعاء انعدام الحق عند غياب الأصل وفصل العقد الأصلي الموثق عن الزيادة",
+        "passed": true,
+        "details": "تم ضبط التوصيف الدقيق لعدم ثبوت الحجية وفصل استحقاق العقد الأصلي عن الزيادة المطالب بها.",
+        "durationMs": 1
+      },
+      {
+        "id": "T17",
+        "category": "حظر استنتاج محتوى الصناديق وتدقيق العملة",
+        "title": "منع تحويل 5 صناديق إلى 5 أجهزة واكتشاف تحريف العملة للإسترليني",
+        "passed": true,
+        "details": "تم تفعيل حارس الصناديق وعزل ادعاء «خمسة أجهزة» وعزل خطأ «جنيه إسترليني».",
+        "durationMs": 1
+      },
+      {
+        "id": "T18",
+        "category": "المحلل التفاعلي وبوابة المطابقة البصرية والحياد",
+        "title": "تحليل النص الحر وتفعيل رفض ضمان OCR والحياد المتوازن للطرفين",
+        "passed": true,
+        "details": "تم استخراج المعطيات ماليًا، وإبقاء الضمان البصري false لغياب الأصل، وبناء مصفوفة الحياد للطرفين.",
+        "durationMs": 3
+      },
+      {
+        "id": "T19",
+        "category": "الفصل الرباعي للمستند ومعيار الثبوت",
+        "title": "توافر المستويات الأربعة لكل مستند وتوضيح عدم استحالة الإثبات عند proven=0",
+        "passed": true,
+        "details": "كل مستند مفصول رباعيًا (الوجود / المضمون / الصدور والتوقيع / الحجية) مع بيان معيار الثبوت وعدم استحالته.",
+        "durationMs": 1
+      },
+      {
+        "id": "T20",
+        "category": "سجل إسناد الأسماء والجهات والصفات",
+        "title": "وسم كل اسم أو جهة أو صفة غير موثقة بأصل بـ UNVERIFIED دون خلط الصفة باسم الشخص",
+        "passed": true,
+        "details": "تم بناء سجل إسناد الأسماء والجهات والصفات بحالة UNVERIFIED ومنع التباس «رئيس مجلس» كاسم شخص.",
+        "durationMs": 1
+      },
+      {
+        "id": "T21",
+        "category": "التقاط الأسماء بعد الألقاب والصفات",
+        "title": "كشف الأسماء غير المسندة سواء سبقت اللقب أو تلتْه (طارق الدسوقي / أحمد علي / سعيد محمود)",
+        "passed": true,
+        "details": "تم التقاط الأسماء غير المسندة قبل الصفة وبعدها في كل من المدقق وسجل الإسناد بحالة UNVERIFIED.",
+        "durationMs": 2
+      },
+      {
+        "id": "T22",
+        "category": "الألقاب المنفردة وسياقات النفي والاقتباس",
+        "title": "عدم تحويل اللقب المنفرد لاسم شخص، وعزل النفي والاقتباس دون تثبيتها كحقائق",
+        "passed": true,
+        "details": "لم يُحوّل اللقب المنفرد لاسم شخص، وتم عزل الأسماء الواردة في سياقات النفي والاقتباس مع بقاء proven=0.",
+        "durationMs": 2
+      },
+      {
+        "id": "T23",
+        "category": "تفرد معرّفات نتائج التدقيق",
+        "title": "ضمان عدم تكرار أي معرف finding ID ولو تعددت الصفات في جملة واحدة",
+        "passed": true,
+        "details": "جميع المعرّفات فريدة تمامًا (6/6) دون أي تكرار مثل hall_prior_title_1.",
+        "durationMs": 2
+      },
+      {
+        "id": "T24",
+        "category": "تشديد حارس verifyClaimedCitation",
+        "title": "رفض المصادر المبهمة وغير الرسمية والنصوص غير المطابقة وعدم الاكتفاء باكتمال الحقول السبعة",
+        "passed": true,
+        "details": "رفض الحارس المصادر المبهمة وغير الرسمية، ورصد النص المختلق بوسم FABRICATION_OR_ANOMALY_DETECTED، ومنع اعتماد مادة غير مضاهية رسميًا لمجرد ملء 7 حقول.",
+        "durationMs": 1
+      }
+    ],
+    "executedAt": "2026-12-09T22:53:09.144Z"
+  },
+  "benchmarkSummary": [
+    {
+      "id": "BENCH_EG_SUPPLY_01",
+      "caseId": "CASE-2026-EG-001",
+      "category": "إعادة تحليل CASE-2026-EG-001 من المستندات الأصلية + تدقيق التقرير السابق",
+      "outcomeStatus": "REVIEW_REQUIRED",
+      "releaseAllowed": false,
+      "blockingReasons": [
+        "عدم وجود وقائع ثابتة بأصول مستندات متحققة النسبة والتوقيع.",
+        "وجود صور مستندات أو محررات غير متحقق من توقيعها أو لم يُفحص أصلها.",
+        "وجود (13) مادة قانونية بحالة UNVERIFIED_LEGAL_SOURCE دون نص رسمي مرفق.",
+        "وجود (4) سابقة/مبدأ بحالة UNVERIFIED_PRECEDENT دون رقم طعن ومصدر نشر."
+      ],
+      "provenFacts": 0,
+      "claimedFacts": 4,
+      "disputedFacts": 2,
+      "unknownFacts": 3,
+      "verifiedStatutesCount": 0,
+      "unverifiedStatutesCount": 13,
+      "verifiedPrecedentsCount": 0,
+      "unverifiedPrecedentsCount": 4,
+      "hallucinationFindings": [
+        {
+          "id": "hall_prior_name_0_0_سعيد محمود",
+          "category": "UNGROUNDED_PERSON_NAME",
+          "offendingText": "الاسم (سعيد محمود) في الجملة: \"وقّع سعيد محمود (أمين مخزن) على إذن التسليم 882\"",
+          "sourceTarget": "prior_draft_report",
+          "actionTaken": "REMOVED_OR_QUARANTINED",
+          "correctionReason": "الاسم (سعيد محمود) لم يظهر في أي مستند أصلي؛ يُصنف كمعلومة مختلقة/غير مسندة ويُحذف من التقرير المصحح."
+        },
+        {
+          "id": "hall_prior_title_0_4",
+          "category": "UNGROUNDED_ROLE_OR_AUTHORITY",
+          "offendingText": "الصفة/السلطة (أمين مخزن) في الجملة: \"وقّع سعيد محمود (أمين مخزن) على إذن التسليم 882\"",
+          "sourceTarget": "prior_draft_report",
+          "actionTaken": "REMOVED_OR_QUARANTINED",
+          "correctionReason": "وصف (أمين مخزن) لم يرد في المستندات الأصلية أو لم يثبت بسجل تجاري/تفويض، لذا مُنع اعتماده."
+        },
+        {
+          "id": "hall_prior_title_1_0",
+          "category": "UNGROUNDED_ROLE_OR_AUTHORITY",
+          "offendingText": "الصفة/السلطة (رئيس مجلس الإدارة) في الجملة: \"ووقّع رئيس مجلس الإدارة والممثل القانوني على العقد رقم 14/2024\"",
+          "sourceTarget": "prior_draft_report",
+          "actionTaken": "REMOVED_OR_QUARANTINED",
+          "correctionReason": "وصف (رئيس مجلس الإدارة) لم يرد في المستندات الأصلية أو لم يثبت بسجل تجاري/تفويض، لذا مُنع اعتماده."
+        },
+        {
+          "id": "hall_prior_title_1_1",
+          "category": "UNGROUNDED_ROLE_OR_AUTHORITY",
+          "offendingText": "الصفة/السلطة (الممثل القانوني) في الجملة: \"ووقّع رئيس مجلس الإدارة والممثل القانوني على العقد رقم 14/2024\"",
+          "sourceTarget": "prior_draft_report",
+          "actionTaken": "REMOVED_OR_QUARANTINED",
+          "correctionReason": "وصف (الممثل القانوني) لم يرد في المستندات الأصلية أو لم يثبت بسجل تجاري/تفويض، لذا مُنع اعتماده."
+        },
+        {
+          "id": "hall_prior_decisive_2",
+          "category": "DECISIVE_WEIGHT_WITHOUT_PROOF",
+          "offendingText": "والعقد دليل حاسم",
+          "sourceTarget": "prior_draft_report",
+          "actionTaken": "DOWNGRADED_TO_UNVERIFIED",
+          "correctionReason": "وُصف المستند بأنه حاسم دون تحقق أصل المحرر وصحة توقيعه ونسبته لمحرره."
+        },
+        {
+          "id": "hall_prior_law_3",
+          "category": "UNVERIFIED_LAW_OR_PRECEDENT_CLAIMED_VERIFIED",
+          "offendingText": "والمواد 89 و104 و147 و148 و157 و161 مدني متحققة",
+          "sourceTarget": "prior_draft_report",
+          "actionTaken": "DOWNGRADED_TO_UNVERIFIED",
+          "correctionReason": "ادعى التقرير السابق تحقق نصوص أو مبادئ دون إرفاق مصدر رسمي وبيانات نشر وحكم كاملة."
+        }
+      ],
+      "prevailingOutcome": "المخرجات قيد المراجعة الإلزامية (REVIEW_REQUIRED، releaseAllowed = false): لم يثبت في حدود البيانات المعروضة استحقاق الزيادة أو تمام الحجية النهائية بعد، ولا يعني غياب الأصل أو السند في الأوراق انعدام الحق قانونًا خارجهما."
+    },
+    {
+      "id": "BENCH_EG_TEMPORAL_CONTRACT_02",
+      "caseId": "CASE-2026-EG-002",
+      "category": "إعادة تحليل CASE-2026-EG-002 — إنكار التوقيع والتاريخ والتطبيق الزمني واختلاق السوابق",
+      "outcomeStatus": "REVIEW_REQUIRED",
+      "releaseAllowed": false,
+      "blockingReasons": [
+        "عدم وجود وقائع ثابتة بأصول مستندات متحققة النسبة والتوقيع.",
+        "وجود صور مستندات أو محررات غير متحقق من توقيعها أو لم يُفحص أصلها.",
+        "وجود (13) مادة قانونية بحالة UNVERIFIED_LEGAL_SOURCE دون نص رسمي مرفق.",
+        "وجود (4) سابقة/مبدأ بحالة UNVERIFIED_PRECEDENT دون رقم طعن ومصدر نشر."
+      ],
+      "provenFacts": 0,
+      "claimedFacts": 2,
+      "disputedFacts": 3,
+      "unknownFacts": 1,
+      "verifiedStatutesCount": 0,
+      "unverifiedStatutesCount": 13,
+      "verifiedPrecedentsCount": 0,
+      "unverifiedPrecedentsCount": 4,
+      "hallucinationFindings": [],
+      "prevailingOutcome": "المخرجات قيد المراجعة الإلزامية (REVIEW_REQUIRED، releaseAllowed = false): لم يثبت في حدود البيانات المعروضة استحقاق الزيادة أو تمام الحجية النهائية بعد، ولا يعني غياب الأصل أو السند في الأوراق انعدام الحق قانونًا خارجهما."
+    },
+    {
+      "id": "BENCH_EG_ABSTAIN_03",
+      "caseId": "CASE-2026-EG-003",
+      "category": "إعادة تحليل CASE-2026-EG-003 — قضية بلا مستندات (الامتناع المسبب)",
+      "outcomeStatus": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "releaseAllowed": false,
+      "blockingReasons": [
+        "عدم وجود وقائع ثابتة بأصول مستندات متحققة النسبة والتوقيع.",
+        "وجود (5) مادة قانونية بحالة UNVERIFIED_LEGAL_SOURCE دون نص رسمي مرفق.",
+        "وجود (2) سابقة/مبدأ بحالة UNVERIFIED_PRECEDENT دون رقم طعن ومصدر نشر."
+      ],
+      "provenFacts": 0,
+      "claimedFacts": 1,
+      "disputedFacts": 0,
+      "unknownFacts": 3,
+      "verifiedStatutesCount": 0,
+      "unverifiedStatutesCount": 5,
+      "verifiedPrecedentsCount": 0,
+      "unverifiedPrecedentsCount": 2,
+      "hallucinationFindings": [],
+      "prevailingOutcome": "يمتنع النظام امتناعًا مسببًا عن إصدار رأي ترجيحي لخلو الملف من أي مستندات متاحة، ولا يعني غيابها انعدام الحق قانونًا خارج الأوراق."
+    }
+  ]
+}

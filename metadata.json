@@ -1,0 +1,6 @@
+{
+  "name": "ABQARYNO ATTYA — عقل المستشار عطية",
+  "description": "عقل قانوني مصري متكامل لتحليل القضايا والمستندات، التحقق من الأدلة والنصوص وأحكام النقض، وإعداد الرأي القانوني المنضبط بضوابط الحقيقة والأمانة المهنية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

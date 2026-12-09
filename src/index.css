@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    background-color: #faf7f0;
+    color: #1b160e;
+  }
+
+  .font-legal-serif {
+    font-family: 'Amiri', Georgia, serif;
+  }
+
+  .font-mono-tabular {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Custom subtle golden scrollbars */
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f4efe3;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #cbb682;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #a98636;
+  }
+}
+
+/* Dedicated formal print stylesheet for single Brain responses & full sessions */
+#brain-print-sheet {
+  display: none;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #1b160e !important;
+  }
+
+  body.printing-brain-sheet #app-shell-root {
+    display: none !important;
+  }
+
+  body.printing-brain-sheet #brain-print-sheet {
+    display: block !important;
+    width: 100%;
+    padding: 12mm 10mm;
+    background: #ffffff;
+    color: #1b160e;
+    direction: rtl;
+  }
+}

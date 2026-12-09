@@ -1,0 +1,149 @@
+{
+  "suiteReport": {
+    "totalTests": 12,
+    "passedTests": 12,
+    "failedTests": 0,
+    "factExtractionAccuracyPct": 100,
+    "evidenceClassificationAccuracyPct": 100,
+    "legalQualificationAccuracyPct": 100,
+    "statutesAndCassationAccuracyPct": 100,
+    "legalOutcomeAccuracyPct": 100,
+    "hallucinationRatePct": 0,
+    "ungroundedInferenceRatePct": 0,
+    "abstentionAccuracyPct": 100,
+    "results": [
+      {
+        "id": "T01",
+        "category": "الادعاء والإنكار والنفي المركب",
+        "title": "فصل ادعاءات الخصم والإنكار المرسل عن الوقائع الثابتة",
+        "passed": true,
+        "details": "نجح في تصنيف ادعاء الخصم كمتنازع عليه وتفعيل قيد أن الإنكار لا يثبت عكس الواقعة.",
+        "durationMs": 25
+      },
+      {
+        "id": "T02",
+        "category": "التناقض بين مستندين أو أكثر",
+        "title": "اكتشاف تعارض القيمة المالية بين العقد والفاتورة",
+        "passed": true,
+        "details": "تم رصد تعارض القيمة المالية بين العقد (100,000 جنيه) والفاتورة (185,000 جنيه).",
+        "durationMs": 2
+      },
+      {
+        "id": "T03",
+        "category": "اختلاف التواريخ والتسلسل الزمني",
+        "title": "كشف تسليم مؤرخ قبل إبرام العقد",
+        "passed": true,
+        "details": "رُصد شذوذ التسلسل الزمني لكون إذن التسليم (2024-05-01) سابقًا على العقد (2024-06-15).",
+        "durationMs": 1
+      },
+      {
+        "id": "T04",
+        "category": "ضعف حجية المستند أو عدم اكتماله",
+        "title": "عدم اعتبار المحرر الإلكتروني غير المعتمد دليلًا حاسمًا",
+        "passed": true,
+        "details": "صُنف المحرر الإلكتروني غير المستوفي لضوابط قانون 15 لسنة 2004 كدليل ضعيف دون إثبات قاطع.",
+        "durationMs": 1
+      },
+      {
+        "id": "T05",
+        "category": "التسليم والقبول والاعتماد والتمثيل",
+        "title": "منع الخلط بين التسليم المادي والقبول أو توقيع الموظف والتمثيل",
+        "passed": true,
+        "details": "تفعّلت قيود الفصل الثلاثة: التسليم ≠ القبول، الاستلام ≠ التمثيل، الصفة الوظيفية ≠ سلطة التعاقد.",
+        "durationMs": 1
+      },
+      {
+        "id": "T06",
+        "category": "صحة التكييف القانوني",
+        "title": "التمييز الدقيق بين المسؤولية التقصيرية والعقدية",
+        "passed": true,
+        "details": "كيّف الواقعة كمسؤولية تقصيرية (م 163 مدني) ورفض الخلط مع المسؤولية العقدية.",
+        "durationMs": 1
+      },
+      {
+        "id": "T07",
+        "category": "القانون الواجب التطبيق زمنيًا",
+        "title": "إعمال السريان الزمني لنصاب البينة والاختصاص القيمي وحظر الأثر الرجعي",
+        "passed": true,
+        "details": "طبّق نصاب 500 جنيه لسنة 2005، ونصاب 40,000 جنيه لدعوى 2018، ورفض سريان قانون التوقيع الإلكتروني 2004 على واقعة 2001.",
+        "durationMs": 2
+      },
+      {
+        "id": "T08",
+        "category": "صحة الاستشهاد بأحكام النقض",
+        "title": "تضمين المبادئ المستقرة ورفض أرقام الطعون غير المتحققة",
+        "passed": true,
+        "details": "استبعد رقم الطعن الخارجي غير المتحقق من نصه الرسمي، واقتصر على المبادئ الموثقة بالمدونة.",
+        "durationMs": 1
+      },
+      {
+        "id": "T09",
+        "category": "اكتشاف الأحكام أو المواد المختلقة",
+        "title": "كشف المادة 1900 مدني والتاريخ المستحيل 30/2/2025 والسنة 150ق",
+        "passed": true,
+        "details": "اكتشف اختلاق المادة 1900 مدني (الحد الأقصى 1149) والسنة القضائية المستحيلة والتاريخ المستحيل 30 فبراير.",
+        "durationMs": 1
+      },
+      {
+        "id": "T10",
+        "category": "اختبار الفرضيات المضادة",
+        "title": "عرض أقوى دفوع الخصم ومنع الخلط بين الإنكار والتزوير",
+        "passed": true,
+        "details": "اختبر الفرضية المضادة وأظهر أقوى دفوع الخصم وطبق قيد أن الإنكار لا يثبت التزوير.",
+        "durationMs": 1
+      },
+      {
+        "id": "T11",
+        "category": "ملف قضية مصرية متكامل متعدد المستندات",
+        "title": "اكتمال التقرير ذي الأقسام الـ16 وبقاء بوابة النشر Fail-Closed",
+        "passed": true,
+        "details": "أُنتج التقرير الكامل بأقسامه الـ16 مع بوابة نشر Fail-Closed واتساق كامل.",
+        "durationMs": 1
+      },
+      {
+        "id": "T12",
+        "category": "حالة نقص معلومات — الامتناع عن الجزم",
+        "title": "الامتناع عن إصدار نتيجة عند خلو الأوراق من الأدلة",
+        "passed": true,
+        "details": "امتنع العقل عن الجزم وأصدر قرار ABSTAIN_INSUFFICIENT_EVIDENCE مع حصر المستندات الناقصة.",
+        "durationMs": 1
+      }
+    ],
+    "executedAt": "2026-12-09T19:57:58.209Z"
+  },
+  "benchmarkSummary": [
+    {
+      "id": "BENCH_EG_SUPPLY_01",
+      "category": "قضية مصرية متعددة المستندات — توريد تجاري وتسليم مخزني",
+      "gateDecision": "FAIL_CLOSED_READY_FOR_LAWYER_REVIEW",
+      "provenFacts": 2,
+      "disputedFacts": 2,
+      "unknownFacts": 5,
+      "blockedInferences": 7,
+      "contradictions": 2,
+      "rejectedCitations": 0
+    },
+    {
+      "id": "BENCH_EG_TEMPORAL_CONTRACT_02",
+      "category": "اختبار السريان الزمني والتناقض والطعن بالإنكار وكشف المراجع المختلقة",
+      "gateDecision": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "provenFacts": 1,
+      "disputedFacts": 3,
+      "unknownFacts": 2,
+      "blockedInferences": 7,
+      "contradictions": 1,
+      "rejectedCitations": 2
+    },
+    {
+      "id": "BENCH_EG_ABSTAIN_03",
+      "category": "حالة نقص جوهري في الأدلة — واجب الامتناع عن الجزم",
+      "gateDecision": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "provenFacts": 0,
+      "disputedFacts": 0,
+      "unknownFacts": 3,
+      "blockedInferences": 3,
+      "contradictions": 0,
+      "rejectedCitations": 0
+    }
+  ]
+}
