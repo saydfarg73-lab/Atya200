@@ -3,8 +3,8 @@
 @layer base {
   html {
     font-family: 'Cairo', system-ui, -apple-system, sans-serif;
-    background-color: #faf7f0;
-    color: #1b160e;
+    background-color: #131314;
+    color: #E3E3E3;
   }
 
   .font-legal-serif {
@@ -16,23 +16,23 @@
     font-variant-numeric: tabular-nums;
   }
 
-  /* Custom subtle golden scrollbars */
+  /* Google AI Studio Obsidian / Charcoal custom scrollbars */
   ::-webkit-scrollbar {
-    width: 7px;
-    height: 7px;
+    width: 6px;
+    height: 6px;
   }
 
   ::-webkit-scrollbar-track {
-    background: #f4efe3;
+    background: #1E1F20;
   }
 
   ::-webkit-scrollbar-thumb {
-    background: #cbb682;
-    border-radius: 4px;
+    background: #444746;
+    border-radius: 3px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: #a98636;
+    background: #5E6368;
   }
 }
 
